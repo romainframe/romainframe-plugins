@@ -1,0 +1,13 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "romainframe-plugins",
+  "description": "Community Claude Code plugins by romainframe — tools, skills, and integrations",
+  "owner": {
+    "name": "Romain",
+    "email": "romain@untereiner.com"
+  },
+  "metadata": {
+    "version": "0.1.0"
+  },
+  "plugins": []
+}
