@@ -199,6 +199,8 @@ jira issue link KEY1 KEY2 Duplicates
 jira issue link KEY1 KEY2 Relates
 ```
 
+**Note:** `--no-input` is NOT supported on `issue link`. Omit it. The link type must be an exact match from the available types — run the command with an invalid type to see the list.
+
 ## Issue Clone / Delete
 
 ```bash
