@@ -1,0 +1,9 @@
+{
+  "name": "jira-cli",
+  "description": "Manage Jira issues, sprints, and epics using the jira CLI (ankitpokhrel/jira-cli). Create, view, edit, list, move, assign, comment on, link, and delete issues. Sprint planning and epic management. Includes Jira wiki markup formatting guide.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Romain",
+    "email": "romain@untereiner.com"
+  }
+}

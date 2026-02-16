@@ -9,5 +9,17 @@
   "metadata": {
     "version": "0.1.0"
   },
-  "plugins": []
+  "plugins": [
+    {
+      "name": "jira-cli",
+      "description": "Manage Jira issues, sprints, and epics using the jira CLI (ankitpokhrel/jira-cli)",
+      "version": "1.0.0",
+      "author": {
+        "name": "Romain",
+        "email": "romain@untereiner.com"
+      },
+      "source": "./plugins/jira-cli",
+      "category": "productivity"
+    }
+  ]
 }
